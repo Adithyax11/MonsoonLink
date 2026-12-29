@@ -1,0 +1,6 @@
+requests
+python-dotenv
+imdlib
+pyyaml
+psycopg[binary]
+geopandas

@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# data (rebuildable with the scripts)
+/data/
+
+# editor, notebooks, OS
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

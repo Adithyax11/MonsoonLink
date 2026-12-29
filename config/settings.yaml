@@ -1,0 +1,22 @@
+commodities:
+  - Onion
+  - Arhar (Tur/Red Gram)(Whole)
+  - Soyabean
+
+states:
+  - Maharashtra
+  - Karnataka
+  - Madhya Pradesh
+  - Gujarat
+  - Rajasthan
+  - Uttar Pradesh
+  - Andhra Pradesh
+
+mandi:
+  page_size: 1000
+  raw_dir: data/raw/mandi
+
+imd:
+  start_year: 1991
+  end_year: 2025
+  raw_dir: data/raw/imd
